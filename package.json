@@ -37,6 +37,7 @@
     }
   },
   "devDependencies": {
+    "@types/node": "^22.20.0",
     "@vitest/coverage-v8": "^5.0.0",
     "concurrently": "^9.2.3",
     "cross-env": "^7.0.3",
